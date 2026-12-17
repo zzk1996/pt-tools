@@ -56,5 +56,6 @@ jobs:
             TAG=lmstudio-fix
             BUILD_TIME=2026-12-18
             COMMIT_ID=${{ github.sha }}
+            GOPROXY=https://proxy.golang.org,direct
           cache-from: type=gha
           cache-to: type=gha,mode=max
